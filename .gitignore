@@ -1,0 +1,14 @@
+# User configuration (do not commit personal network settings)
+nettray_config.json
+
+# Build artifacts (published via GitHub Releases)
+NetTray.exe
+app.ico
+*.pdb
+
+# Temporary and test outputs
+*.tmp
+selftest*.txt
+bin/
+obj/
+.vs/
